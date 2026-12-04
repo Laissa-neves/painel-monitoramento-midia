@@ -34,7 +34,7 @@ const VOCABULARIO: Record<Empresa["setor"], Record<string, string>> = {
     unidade: "estação de bicicletas",
     unidades: "estações de bicicletas",
     clientes: "usuários",
-    produto: "plano mensal de patinetes",
+    produto: "assinatura mensal de patinetes",
     metrica: "viagens por mês",
     insumo: "baterias",
     orgao: "secretaria de transportes",
