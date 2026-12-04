@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  /* cor do cliente, definida no layout de cada empresa */
+  --color-marca: var(--marca, #44403c);
+  --color-marca-escura: var(--marca-escura, #292524);
+  --color-marca-suave: var(--marca-suave, #f5f5f4);
+}
+
+body {
+  background: #f6f5f1;
+  color: #1d1b18;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-marca);
+  outline-offset: 2px;
+}
