@@ -4,6 +4,8 @@ import path from "node:path";
 import { screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import LayoutEmpresa from "@/app/[lang]/[empresa]/layout";
+import PaginaEmpresa from "@/app/[lang]/[empresa]/page";
+import Inicio from "@/app/[lang]/page";
 import { Cabecalho } from "@/components/cabecalho";
 import { buscarEmpresa, EMPRESAS } from "@/empresas";
 import { dicionario, ehIdioma, formatar, formatarData, IDIOMAS } from "@/i18n";
@@ -91,6 +93,13 @@ describe("empresas white-label", () => {
     await expect(
       LayoutEmpresa({ children: null, params: Promise.resolve({ lang: "pt", empresa: "nao-existe" }) } as never),
     ).rejects.toThrow("NEXT_NOT_FOUND");
+  });
+
+  it("a página da empresa também dá 404 em vez de quebrar, já que renderiza junto com o layout", async () => {
+    await expect(PaginaEmpresa({ params: Promise.resolve({ lang: "pt", empresa: "nao-existe" }) } as never)).rejects.toThrow(
+      "NEXT_NOT_FOUND",
+    );
+    await expect(Inicio({ params: Promise.resolve({ lang: "fr" }) } as never)).rejects.toThrow("NEXT_NOT_FOUND");
   });
 
   it("o cabeçalho mostra logo, nome e setor traduzido, e a troca de idioma mantém os filtros", () => {
