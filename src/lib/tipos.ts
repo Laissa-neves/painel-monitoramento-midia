@@ -12,6 +12,18 @@ export const TEMAS = [
 ] as const;
 export type Tema = (typeof TEMAS)[number];
 
+// veículos inventados para o projeto
+export const VEICULOS = [
+  "Diário Serra Azul",
+  "Portal Ponto Norte",
+  "Revista Mercado Claro",
+  "Rádio Maré Alta",
+  "Canal Horizonte 7",
+  "Boletim Cidade Viva",
+  "Blog Tecla Verde",
+  "Jornal Vale Aberto",
+] as const;
+
 export interface Noticia {
   id: string;
   empresa: string;

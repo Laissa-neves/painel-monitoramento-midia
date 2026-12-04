@@ -1,5 +1,5 @@
 import { EMPRESAS, type Empresa } from "@/empresas";
-import { SENTIMENTOS, TEMAS, type Noticia, type Sentimento, type Tema } from "./tipos";
+import { SENTIMENTOS, TEMAS, VEICULOS, type Noticia, type Sentimento, type Tema } from "./tipos";
 
 // Gera as notícias fictícias do projeto. A mesma semente sempre produz a mesma lista,
 // o que mantém o JSON versionado, os testes e os evals estáveis.
@@ -8,17 +8,6 @@ export const SEMENTE = 20261203;
 export const POR_EMPRESA = 70;
 export const PRIMEIRO_DIA = "2026-09-01";
 export const ULTIMO_DIA = "2026-11-30";
-
-export const VEICULOS = [
-  "Diário Serra Azul",
-  "Portal Ponto Norte",
-  "Revista Mercado Claro",
-  "Rádio Maré Alta",
-  "Canal Horizonte 7",
-  "Boletim Cidade Viva",
-  "Blog Tecla Verde",
-  "Jornal Vale Aberto",
-];
 
 const CIDADES = [
   "Porto Celeste",
