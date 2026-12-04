@@ -17,7 +17,8 @@ export class ProvedorAnthropic implements ProvedorLLM {
   private async gerar({ sistema, usuario }: { sistema: string; usuario: string }): Promise<string> {
     const resposta = await this.cliente.beta.messages.create({
       model: this.modelo,
-      max_tokens: 4000,
+      // o raciocínio do modelo também conta neste limite; folga evita resposta cortada
+      max_tokens: 16000,
       system: sistema,
       messages: [{ role: "user", content: usuario }],
       // tarefa curta e com contexto fechado: esforço baixo basta e responde mais rápido
