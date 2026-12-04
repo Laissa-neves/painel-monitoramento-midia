@@ -25,8 +25,8 @@ export function formatar(texto: string, valores: Record<string, string | number>
   );
 }
 
-export function formatarData(iso: string, idioma: Idioma, opcoes?: Intl.DateTimeFormatOptions): string {
-  return new Intl.DateTimeFormat(LOCALES[idioma], { timeZone: "UTC", ...(opcoes ?? { dateStyle: "short" }) }).format(
-    new Date(`${iso}T00:00:00Z`),
-  );
+const DATA_PADRAO: Intl.DateTimeFormatOptions = { day: "2-digit", month: "2-digit", year: "numeric" };
+
+export function formatarData(iso: string, idioma: Idioma, opcoes: Intl.DateTimeFormatOptions = DATA_PADRAO): string {
+  return new Intl.DateTimeFormat(LOCALES[idioma], { timeZone: "UTC", ...opcoes }).format(new Date(`${iso}T00:00:00Z`));
 }

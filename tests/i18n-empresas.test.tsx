@@ -56,8 +56,8 @@ describe("dicionários", () => {
     expect(formatar("{n} de {t}", { n: 2, t: 5 })).toBe("2 de 5");
     expect(formatar("{sem}", {})).toBe("{sem}");
     expect(formatarData("2026-11-03", "pt")).toBe("03/11/2026");
-    expect(formatarData("2026-11-03", "en")).toBe("11/3/26");
-    expect(formatarData("2026-11-03", "es")).toBe("3/11/26");
+    expect(formatarData("2026-11-03", "en")).toBe("11/03/2026");
+    expect(formatarData("2026-11-03", "es")).toBe("03/11/2026");
   });
 
   it("reconhece só os idiomas suportados", () => {
