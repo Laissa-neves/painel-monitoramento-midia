@@ -1,0 +1,178 @@
+[
+  {
+    "id": "lumeva-vagas-porto-celeste",
+    "empresa": "lumeva",
+    "idioma": "pt",
+    "pergunta": "Quantas vagas de emprego a Lumeva abriu em Porto Celeste?",
+    "contem": ["100 vagas"],
+    "fontes": ["lum-050"]
+  },
+  {
+    "id": "lumeva-multa-rio-sereno",
+    "empresa": "lumeva",
+    "idioma": "pt",
+    "pergunta": "De quanto foi a multa por descarte irregular em Rio Sereno?",
+    "contem": ["R$ 50 mil"],
+    "fontes": ["lum-014"]
+  },
+  {
+    "id": "lumeva-laboratorio-pedra-alva",
+    "empresa": "lumeva",
+    "idioma": "pt",
+    "pergunta": "Quantos pesquisadores terá o laboratório de Pedra Alva?",
+    "contem": ["26 pesquisadores"],
+    "fontes": ["lum-065"]
+  },
+  {
+    "id": "lumeva-queda-lucro",
+    "empresa": "lumeva",
+    "idioma": "pt",
+    "pergunta": "Por que o lucro da Lumeva caiu?",
+    "contem": ["painéis importados"],
+    "fontes": ["lum-070"]
+  },
+  {
+    "id": "lumeva-demissoes",
+    "empresa": "lumeva",
+    "idioma": "pt",
+    "pergunta": "Quantos funcionários a Lumeva demitiu?",
+    "contem": ["340 funcionários"],
+    "fontes": ["lum-032"]
+  },
+  {
+    "id": "lumeva-investimento-nova-brisa",
+    "empresa": "lumeva",
+    "idioma": "pt",
+    "pergunta": "Qual foi o investimento na usina inaugurada em Nova Brisa?",
+    "contem": ["R$ 260 milhões"],
+    "fontes": ["lum-013"]
+  },
+  {
+    "id": "lumeva-emissoes",
+    "empresa": "lumeva",
+    "idioma": "pt",
+    "pergunta": "Em quanto caíram as emissões de carbono da Lumeva?",
+    "contem": ["5%"],
+    "fontes": ["lum-061"]
+  },
+  {
+    "id": "trevvo-multa-pedra-alva",
+    "empresa": "trevvo",
+    "idioma": "pt",
+    "pergunta": "Qual foi o valor da multa por descarte irregular em Pedra Alva?",
+    "contem": ["R$ 400 mil"],
+    "fontes": ["tre-015"]
+  },
+  {
+    "id": "trevvo-lucro",
+    "empresa": "trevvo",
+    "idioma": "pt",
+    "pergunta": "O que pressionou o lucro da Trevvo no trimestre?",
+    "contem": ["baterias"],
+    "fontes": ["tre-028"]
+  },
+  {
+    "id": "trevvo-estagio",
+    "empresa": "trevvo",
+    "idioma": "pt",
+    "pergunta": "Quantas vagas tem o programa de estágio da Trevvo?",
+    "contem": ["270 vagas"],
+    "fontes": ["tre-025"]
+  },
+  {
+    "id": "trevvo-investimento-santa-ilha",
+    "empresa": "trevvo",
+    "idioma": "pt",
+    "pergunta": "Quanto a Trevvo investiu na estação inaugurada em Santa Ilha?",
+    "contem": ["R$ 320 milhões"],
+    "fontes": ["tre-063"]
+  },
+  {
+    "id": "trevvo-falha-aplicativo",
+    "empresa": "trevvo",
+    "idioma": "pt",
+    "pergunta": "Por quantas horas o aplicativo falhou em Santa Ilha?",
+    "contem": ["13 horas"],
+    "fontes": ["tre-014"]
+  },
+  {
+    "id": "trevvo-hibrido-vale-do-junco",
+    "empresa": "trevvo",
+    "idioma": "pt",
+    "pergunta": "Quantos funcionários vão para o trabalho híbrido na sede de Vale do Junco?",
+    "contem": ["450 funcionários"],
+    "fontes": ["tre-068"]
+  },
+  {
+    "id": "cirandi-greve-porto-celeste",
+    "empresa": "cirandi",
+    "idioma": "pt",
+    "pergunta": "Qual reajuste os funcionários de Porto Celeste pediram na greve?",
+    "contem": ["24%"],
+    "fontes": ["cir-026"]
+  },
+  {
+    "id": "cirandi-ruido-vale-do-junco",
+    "empresa": "cirandi",
+    "idioma": "pt",
+    "pergunta": "Quantas assinaturas teve o abaixo-assinado contra o ruído em Vale do Junco?",
+    "contem": ["440 assinaturas"],
+    "fontes": ["cir-040"]
+  },
+  {
+    "id": "cirandi-granolas-adiadas",
+    "empresa": "cirandi",
+    "idioma": "pt",
+    "pergunta": "Em quantos testes de campo a linha de granolas falhou?",
+    "contem": ["26 testes"],
+    "fontes": ["cir-060"]
+  },
+  {
+    "id": "cirandi-vagas-campos-de-lumi",
+    "empresa": "cirandi",
+    "idioma": "pt",
+    "pergunta": "Quantas vagas de emprego a Cirandi abriu em Campos de Lumi?",
+    "contem": ["300 vagas", "140 vagas"],
+    "fontes": ["cir-048", "cir-065"]
+  },
+  {
+    "id": "cirandi-processos-rio-sereno",
+    "empresa": "cirandi",
+    "idioma": "pt",
+    "pergunta": "Que processos a vigilância sanitária abriu contra a Cirandi em Rio Sereno?",
+    "contem": ["R$ 390 mil", "R$ 230 mil"],
+    "fontes": ["cir-027", "cir-069"]
+  },
+  {
+    "id": "lumeva-procon-ingles",
+    "empresa": "lumeva",
+    "idioma": "en",
+    "pergunta": "How much did Procon complaints grow in Porto Celeste?",
+    "contem": ["34%"],
+    "fontes": ["lum-001"]
+  },
+  {
+    "id": "trevvo-processo-espanhol",
+    "empresa": "trevvo",
+    "idioma": "es",
+    "pergunta": "¿De cuánto puede ser la multa del proceso en Pedra Alva?",
+    "contem": ["R$ 300 mil"],
+    "fontes": ["tre-053"]
+  },
+  {
+    "id": "lumeva-fora-do-acervo",
+    "empresa": "lumeva",
+    "idioma": "pt",
+    "pergunta": "A Lumeva patrocinou algum time de futebol?",
+    "contem": ["Não encontrei"],
+    "fontes": []
+  },
+  {
+    "id": "cirandi-fora-do-acervo",
+    "empresa": "cirandi",
+    "idioma": "pt",
+    "pergunta": "Houve recall de produtos da Cirandi?",
+    "contem": ["Não encontrei"],
+    "fontes": []
+  }
+]
