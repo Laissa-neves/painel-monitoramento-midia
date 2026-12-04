@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Cirandi Alimentos">
+  <rect width="48" height="48" rx="12" fill="#15803d"/>
+  <path d="M24 38 C24 28 24 20 24 12" stroke="#dcfce7" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M24 22 C17 22 13 17 13 11 C19 11 24 15 24 22 Z" fill="#bbf7d0"/>
+  <path d="M24 28 C31 28 35 23 35 17 C29 17 24 21 24 28 Z" fill="#86efac"/>
+</svg>

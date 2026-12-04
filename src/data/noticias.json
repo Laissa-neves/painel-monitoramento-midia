@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "lum-001",
+    "empresa": "lumeva",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-09-01",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Reclamações contra a Lumeva Energia sobem 34%",
+    "trecho": "As reclamações de consumidores contra a Lumeva Energia subiram 34% no Procon de Porto Celeste. A maior parte trata de cobranças em duplicidade."
+  },
+  {
+    "id": "lum-002",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-02",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia cria programa de estágio com 280 vagas",
+    "trecho": "O programa de estágio da Lumeva Energia terá 280 vagas, com prioridade para estudantes de Alto Cedral. A bolsa é 27% maior que a média da região."
+  },
+  {
+    "id": "lum-003",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-09-07",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia obtém licença para operar em Rio Sereno",
+    "trecho": "A agência estadual de energia concedeu à Lumeva Energia a licença para operar em Rio Sereno. A autorização vale por 23 meses e pode ser renovada."
+  },
+  {
+    "id": "lum-004",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-08",
+    "tema": "atendimento",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia lidera ranking de satisfação em Alto Cedral",
+    "trecho": "Uma pesquisa com 150 consumidores de Alto Cedral colocou a Lumeva Energia no topo do ranking de satisfação do setor. O atendimento digital foi o item mais bem avaliado."
+  },
+  {
+    "id": "lum-005",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-08",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Agência estadual de energia abre consulta que afeta a Lumeva Energia",
+    "trecho": "A agência estadual de energia abriu consulta pública sobre novas regras que podem afetar a Lumeva Energia em Pedra Alva. O prazo para contribuições é de 27 dias."
+  },
+  {
+    "id": "lum-006",
+    "empresa": "lumeva",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-10",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Receita da Lumeva Energia fica estável no trimestre",
+    "trecho": "A receita da Lumeva Energia variou 27% no trimestre, dentro do previsto pela empresa. A companhia manteve as projeções para o ano e citou Pedra Alva como mercado prioritário."
+  },
+  {
+    "id": "lum-007",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-10",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia abre laboratório de inovação em Rio Sereno",
+    "trecho": "O novo laboratório da Lumeva Energia em Rio Sereno terá 8 pesquisadores dedicados a novos produtos. A empresa investiu R$ 33 milhões na estrutura."
+  },
+  {
+    "id": "lum-008",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-11",
+    "tema": "regulacao",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia tem operação interditada em Nova Brisa",
+    "trecho": "A usina solar da Lumeva Energia em Nova Brisa foi interditada por 5 dias pela agência estadual de energia. A empresa diz que cumpre as exigências."
+  },
+  {
+    "id": "lum-009",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-12",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia compra terreno em Campos de Lumi",
+    "trecho": "A Lumeva Energia comprou um terreno de 280 mil metros quadrados em Campos de Lumi. A empresa ainda não definiu o uso da área."
+  },
+  {
+    "id": "lum-010",
+    "empresa": "lumeva",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-13",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia estuda expansão para Porto Celeste",
+    "trecho": "A Lumeva Energia avalia levar a operação para Porto Celeste no ano que vem. Um estudo de viabilidade com 240 entrevistas está em andamento."
+  },
+  {
+    "id": "lum-011",
+    "empresa": "lumeva",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-09-17",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Obra da Lumeva Energia em Campos de Lumi atrasa 8 meses",
+    "trecho": "A obra da nova usina solar da Lumeva Energia em Campos de Lumi está 8 meses atrasada. A prefeitura cobra um novo cronograma."
+  },
+  {
+    "id": "lum-012",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-09-18",
+    "tema": "atendimento",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia reduz tempo de espera no atendimento",
+    "trecho": "A Lumeva Energia cortou em 29% o tempo médio de espera no atendimento aos consumidores. A central de Vale do Junco passou a funcionar também aos domingos."
+  },
+  {
+    "id": "lum-013",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-18",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia inaugura usina solar em Nova Brisa",
+    "trecho": "A Lumeva Energia inaugurou uma usina solar em Nova Brisa, com investimento de R$ 260 milhões. A unidade deve atender toda a região."
+  },
+  {
+    "id": "lum-014",
+    "empresa": "lumeva",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-20",
+    "tema": "sustentabilidade",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia é multada por descarte irregular",
+    "trecho": "A Lumeva Energia recebeu multa de R$ 50 mil por descarte irregular de resíduos em Rio Sereno. A empresa afirma que vai recorrer da decisão."
+  },
+  {
+    "id": "lum-015",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-20",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia lança assinatura de energia solar",
+    "trecho": "A Lumeva Energia lançou em Alto Cedral a assinatura de energia solar, com previsão de alcançar 270 consumidores no primeiro ano. O projeto levou dois anos de desenvolvimento."
+  },
+  {
+    "id": "lum-016",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-22",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia fecha usina solar em Campos de Lumi",
+    "trecho": "A Lumeva Energia fechou a usina solar de Campos de Lumi por baixa demanda. Os 210 funcionários serão remanejados para outras unidades."
+  },
+  {
+    "id": "lum-017",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-23",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia obtém licença para operar em Alto Cedral",
+    "trecho": "A agência estadual de energia concedeu à Lumeva Energia a licença para operar em Alto Cedral. A autorização vale por 23 meses e pode ser renovada."
+  },
+  {
+    "id": "lum-018",
+    "empresa": "lumeva",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-09-25",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia compra terreno em Vale do Junco",
+    "trecho": "A Lumeva Energia comprou um terreno de 190 mil metros quadrados em Vale do Junco. A empresa ainda não definiu o uso da área."
+  },
+  {
+    "id": "lum-019",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-09-25",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia lança assinatura de energia solar",
+    "trecho": "A Lumeva Energia lançou em Porto Celeste a assinatura de energia solar, com previsão de alcançar 250 consumidores no primeiro ano. O projeto levou dois anos de desenvolvimento."
+  },
+  {
+    "id": "lum-020",
+    "empresa": "lumeva",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-26",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia bate recorde com 410 megawatts instalados",
+    "trecho": "A Lumeva Energia chegou a 410 megawatts instalados, o maior número desde a fundação. O avanço veio principalmente das operações em Nova Brisa."
+  },
+  {
+    "id": "lum-021",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-26",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia inaugura usina solar em Campos de Lumi",
+    "trecho": "A Lumeva Energia inaugurou uma usina solar em Campos de Lumi, com investimento de R$ 440 milhões. A unidade deve atender toda a região."
+  },
+  {
+    "id": "lum-022",
+    "empresa": "lumeva",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-27",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Obra da Lumeva Energia em Alto Cedral atrasa 3 meses",
+    "trecho": "A obra da nova usina solar da Lumeva Energia em Alto Cedral está 3 meses atrasada. A prefeitura cobra um novo cronograma."
+  },
+  {
+    "id": "lum-023",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-28",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia vence disputa com a agência estadual de energia",
+    "trecho": "A Justiça deu ganho de causa à Lumeva Energia em disputa com a agência estadual de energia sobre tarifas em Vale do Junco. A decisão evita um custo de R$ 160 mil."
+  },
+  {
+    "id": "lum-024",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-09-29",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Obra da Lumeva Energia em Santa Ilha atrasa 14 meses",
+    "trecho": "A obra da nova usina solar da Lumeva Energia em Santa Ilha está 14 meses atrasada. A prefeitura cobra um novo cronograma."
+  },
+  {
+    "id": "lum-025",
+    "empresa": "lumeva",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-29",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Projeto piloto da Lumeva Energia é suspenso em Alto Cedral",
+    "trecho": "O projeto piloto da Lumeva Energia em Alto Cedral foi suspenso depois de 6 dias. Participantes relataram problemas de funcionamento."
+  },
+  {
+    "id": "lum-026",
+    "empresa": "lumeva",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-10-05",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia amplia horário da central em Porto Celeste",
+    "trecho": "A central de atendimento da Lumeva Energia em Porto Celeste passa a atender até as 22h. A mudança atende cerca de 40 consumidores da região."
+  },
+  {
+    "id": "lum-027",
+    "empresa": "lumeva",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-06",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia inaugura usina solar em Campos de Lumi",
+    "trecho": "A Lumeva Energia inaugurou uma usina solar em Campos de Lumi, com investimento de R$ 390 milhões. A unidade deve atender toda a região."
+  },
+  {
+    "id": "lum-028",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-10-07",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia revisa meta para baixo",
+    "trecho": "A Lumeva Energia reduziu a meta anual para 340 megawatts instalados depois de um trimestre fraco. Investidores em Nova Brisa cobraram explicações sobre o atraso."
+  },
+  {
+    "id": "lum-029",
+    "empresa": "lumeva",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-07",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia adia lançamento da assinatura de energia solar",
+    "trecho": "A Lumeva Energia adiou para o próximo ano o lançamento da assinatura de energia solar em Nova Brisa. A empresa cita falhas encontradas em 7 testes de campo."
+  },
+  {
+    "id": "lum-030",
+    "empresa": "lumeva",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-09",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia bate recorde com 440 megawatts instalados",
+    "trecho": "A Lumeva Energia chegou a 440 megawatts instalados, o maior número desde a fundação. O avanço veio principalmente das operações em Nova Brisa."
+  },
+  {
+    "id": "lum-031",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-10-10",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia chega a 27 usinas solares",
+    "trecho": "Com a abertura em Pedra Alva, a Lumeva Energia chegou a 27 usinas solares. A meta é crescer 13% até o fim do ano que vem."
+  },
+  {
+    "id": "lum-032",
+    "empresa": "lumeva",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-10-11",
+    "tema": "empregos",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia demite 340 funcionários",
+    "trecho": "A Lumeva Energia demitiu 340 funcionários na unidade de Pedra Alva. O sindicato da categoria convocou assembleia para a próxima semana."
+  },
+  {
+    "id": "lum-033",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-10-11",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia reorganiza equipes em Alto Cedral",
+    "trecho": "A Lumeva Energia anunciou uma reorganização das equipes de Alto Cedral, sem cortes previstos. Cerca de 140 funcionários mudam de área."
+  },
+  {
+    "id": "lum-034",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-10-12",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia cria programa de estágio com 110 vagas",
+    "trecho": "O programa de estágio da Lumeva Energia terá 110 vagas, com prioridade para estudantes de Porto Celeste. A bolsa é 9% maior que a média da região."
+  },
+  {
+    "id": "lum-035",
+    "empresa": "lumeva",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-13",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Receita da Lumeva Energia fica estável no trimestre",
+    "trecho": "A receita da Lumeva Energia variou 22% no trimestre, dentro do previsto pela empresa. A companhia manteve as projeções para o ano e citou Alto Cedral como mercado prioritário."
+  },
+  {
+    "id": "lum-036",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-10-15",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia acompanha mudança de regra em Alto Cedral",
+    "trecho": "A Lumeva Energia diz acompanhar a proposta de mudança de regra em Alto Cedral e prevê impacto de 32% nos custos, sem detalhar valores."
+  },
+  {
+    "id": "lum-037",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-15",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia revisa meta para baixo",
+    "trecho": "A Lumeva Energia reduziu a meta anual para 140 megawatts instalados depois de um trimestre fraco. Investidores em Pedra Alva cobraram explicações sobre o atraso."
+  },
+  {
+    "id": "lum-038",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-17",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Projeto piloto da Lumeva Energia é suspenso em Vale do Junco",
+    "trecho": "O projeto piloto da Lumeva Energia em Vale do Junco foi suspenso depois de 29 dias. Participantes relataram problemas de funcionamento."
+  },
+  {
+    "id": "lum-039",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-10-17",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia amplia horário da central em Porto Celeste",
+    "trecho": "A central de atendimento da Lumeva Energia em Porto Celeste passa a atender até as 22h. A mudança atende cerca de 110 consumidores da região."
+  },
+  {
+    "id": "lum-040",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-20",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia cria programa de estágio com 80 vagas",
+    "trecho": "O programa de estágio da Lumeva Energia terá 80 vagas, com prioridade para estudantes de Campos de Lumi. A bolsa é 30% maior que a média da região."
+  },
+  {
+    "id": "lum-041",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-23",
+    "tema": "sustentabilidade",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia é multada por descarte irregular",
+    "trecho": "A Lumeva Energia recebeu multa de R$ 350 mil por descarte irregular de resíduos em Porto Celeste. A empresa afirma que vai recorrer da decisão."
+  },
+  {
+    "id": "lum-042",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-10-23",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Receita da Lumeva Energia fica estável no trimestre",
+    "trecho": "A receita da Lumeva Energia variou 14% no trimestre, dentro do previsto pela empresa. A companhia manteve as projeções para o ano e citou Rio Sereno como mercado prioritário."
+  },
+  {
+    "id": "lum-043",
+    "empresa": "lumeva",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-24",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia adia lançamento da assinatura de energia solar",
+    "trecho": "A Lumeva Energia adiou para o próximo ano o lançamento da assinatura de energia solar em Pedra Alva. A empresa cita falhas encontradas em 10 testes de campo."
+  },
+  {
+    "id": "lum-044",
+    "empresa": "lumeva",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-10-25",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Projeto piloto da Lumeva Energia é suspenso em Rio Sereno",
+    "trecho": "O projeto piloto da Lumeva Energia em Rio Sereno foi suspenso depois de 25 dias. Participantes relataram problemas de funcionamento."
+  },
+  {
+    "id": "lum-045",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-25",
+    "tema": "inovacao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia testa nova tecnologia em Vale do Junco",
+    "trecho": "A Lumeva Energia iniciou um teste com 410 consumidores em Vale do Junco para avaliar um novo sistema de monitoramento. O resultado deve sair em seis meses."
+  },
+  {
+    "id": "lum-046",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-26",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia bate recorde com 200 megawatts instalados",
+    "trecho": "A Lumeva Energia chegou a 200 megawatts instalados, o maior número desde a fundação. O avanço veio principalmente das operações em Rio Sereno."
+  },
+  {
+    "id": "lum-047",
+    "empresa": "lumeva",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-10-26",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia chega a 14 usinas solares",
+    "trecho": "Com a abertura em Rio Sereno, a Lumeva Energia chegou a 14 usinas solares. A meta é crescer 13% até o fim do ano que vem."
+  },
+  {
+    "id": "lum-048",
+    "empresa": "lumeva",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-10-30",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia obtém licença para operar em Santa Ilha",
+    "trecho": "A agência estadual de energia concedeu à Lumeva Energia a licença para operar em Santa Ilha. A autorização vale por 27 meses e pode ser renovada."
+  },
+  {
+    "id": "lum-049",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-31",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia obtém licença para operar em Vale do Junco",
+    "trecho": "A agência estadual de energia concedeu à Lumeva Energia a licença para operar em Vale do Junco. A autorização vale por 3 meses e pode ser renovada."
+  },
+  {
+    "id": "lum-050",
+    "empresa": "lumeva",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-31",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia abre 100 vagas em Porto Celeste",
+    "trecho": "A Lumeva Energia abriu 100 vagas de emprego em Porto Celeste, a maior parte para a nova usina solar. As inscrições vão até o fim do mês."
+  },
+  {
+    "id": "lum-051",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-03",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia adia lançamento da assinatura de energia solar",
+    "trecho": "A Lumeva Energia adiou para o próximo ano o lançamento da assinatura de energia solar em Porto Celeste. A empresa cita falhas encontradas em 7 testes de campo."
+  },
+  {
+    "id": "lum-052",
+    "empresa": "lumeva",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-05",
+    "tema": "inovacao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia firma parceria com universidade",
+    "trecho": "A Lumeva Energia assinou acordo com uma universidade de Alto Cedral para pesquisa aplicada. O valor do contrato, de R$ 130 mil, não inclui bolsas."
+  },
+  {
+    "id": "lum-053",
+    "empresa": "lumeva",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-05",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia recebe selo ambiental em Pedra Alva",
+    "trecho": "A usina solar da Lumeva Energia em Pedra Alva recebeu um selo de gestão ambiental depois de 5 dias de auditoria. A empresa pretende levar o modelo às outras unidades."
+  },
+  {
+    "id": "lum-054",
+    "empresa": "lumeva",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-06",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia cresce 32% no trimestre",
+    "trecho": "A Lumeva Energia registrou alta de 32% na receita do trimestre, puxada pela assinatura de energia solar. A diretoria atribui o resultado à demanda em Rio Sereno."
+  },
+  {
+    "id": "lum-055",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-11-11",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Lumeva Energia revisa meta para baixo",
+    "trecho": "A Lumeva Energia reduziu a meta anual para 200 megawatts instalados depois de um trimestre fraco. Investidores em Alto Cedral cobraram explicações sobre o atraso."
+  },
+  {
+    "id": "lum-056",
+    "empresa": "lumeva",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-11-11",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Obra da Lumeva Energia em Pedra Alva atrasa 21 meses",
+    "trecho": "A obra da nova usina solar da Lumeva Energia em Pedra Alva está 21 meses atrasada. A prefeitura cobra um novo cronograma."
+  },
+  {
+    "id": "lum-057",
+    "empresa": "lumeva",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-14",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia recebe selo ambiental em Alto Cedral",
+    "trecho": "A usina solar da Lumeva Energia em Alto Cedral recebeu um selo de gestão ambiental depois de 24 dias de auditoria. A empresa pretende levar o modelo às outras unidades."
+  },
+  {
+    "id": "lum-058",
+    "empresa": "lumeva",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-11-15",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia acompanha mudança de regra em Campos de Lumi",
+    "trecho": "A Lumeva Energia diz acompanhar a proposta de mudança de regra em Campos de Lumi e prevê impacto de 3% nos custos, sem detalhar valores."
+  },
+  {
+    "id": "lum-059",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-17",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia acompanha mudança de regra em Rio Sereno",
+    "trecho": "A Lumeva Energia diz acompanhar a proposta de mudança de regra em Rio Sereno e prevê impacto de 28% nos custos, sem detalhar valores."
+  },
+  {
+    "id": "lum-060",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-11-17",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia lança assinatura de energia solar",
+    "trecho": "A Lumeva Energia lançou em Alto Cedral a assinatura de energia solar, com previsão de alcançar 190 consumidores no primeiro ano. O projeto levou dois anos de desenvolvimento."
+  },
+  {
+    "id": "lum-061",
+    "empresa": "lumeva",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-11-17",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia reduz emissões em 5%",
+    "trecho": "A Lumeva Energia informou queda de 5% nas emissões de carbono em um ano. A usina solar de Rio Sereno passou a operar com reaproveitamento de água."
+  },
+  {
+    "id": "lum-062",
+    "empresa": "lumeva",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-17",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia muda canais de atendimento",
+    "trecho": "A partir do mês que vem, a Lumeva Energia concentra o atendimento em aplicativo e chat. O posto presencial de Nova Brisa continua aberto em horário reduzido."
+  },
+  {
+    "id": "lum-063",
+    "empresa": "lumeva",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-19",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia participa de fórum ambiental em Campos de Lumi",
+    "trecho": "Representantes da Lumeva Energia apresentaram em Campos de Lumi o plano de redução de resíduos. A empresa não divulgou números novos durante o evento."
+  },
+  {
+    "id": "lum-064",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-11-20",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia amplia horário da central em Rio Sereno",
+    "trecho": "A central de atendimento da Lumeva Energia em Rio Sereno passa a atender até as 22h. A mudança atende cerca de 270 consumidores da região."
+  },
+  {
+    "id": "lum-065",
+    "empresa": "lumeva",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-11-20",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia abre laboratório de inovação em Pedra Alva",
+    "trecho": "O novo laboratório da Lumeva Energia em Pedra Alva terá 26 pesquisadores dedicados a novos produtos. A empresa investiu R$ 28 milhões na estrutura."
+  },
+  {
+    "id": "lum-066",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-11-22",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Lumeva Energia estuda expansão para Alto Cedral",
+    "trecho": "A Lumeva Energia avalia levar a operação para Alto Cedral no ano que vem. Um estudo de viabilidade com 420 entrevistas está em andamento."
+  },
+  {
+    "id": "lum-067",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-11-28",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia cresce 29% no trimestre",
+    "trecho": "A Lumeva Energia registrou alta de 29% na receita do trimestre, puxada pela assinatura de energia solar. A diretoria atribui o resultado à demanda em Rio Sereno."
+  },
+  {
+    "id": "lum-068",
+    "empresa": "lumeva",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-29",
+    "tema": "atendimento",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia lidera ranking de satisfação em Campos de Lumi",
+    "trecho": "Uma pesquisa com 430 consumidores de Campos de Lumi colocou a Lumeva Energia no topo do ranking de satisfação do setor. O atendimento digital foi o item mais bem avaliado."
+  },
+  {
+    "id": "lum-069",
+    "empresa": "lumeva",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-29",
+    "tema": "atendimento",
+    "sentimento": "positivo",
+    "titulo": "Lumeva Energia reduz tempo de espera no atendimento",
+    "trecho": "A Lumeva Energia cortou em 34% o tempo médio de espera no atendimento aos consumidores. A central de Porto Celeste passou a funcionar também aos domingos."
+  },
+  {
+    "id": "lum-070",
+    "empresa": "lumeva",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-11-30",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Lucro da Lumeva Energia cai 25%",
+    "trecho": "O lucro da Lumeva Energia recuou 25% no trimestre, pressionado pelo custo de painéis importados. A empresa diz que a operação de Pedra Alva foi a mais afetada."
+  },
+  {
+    "id": "tre-001",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-09-01",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade fecha estação de bicicletas em Vale do Junco",
+    "trecho": "A Trevvo Mobilidade fechou a estação de bicicletas de Vale do Junco por baixa demanda. Os 130 funcionários serão remanejados para outras unidades."
+  },
+  {
+    "id": "tre-002",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-02",
+    "tema": "inovacao",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade testa nova tecnologia em Santa Ilha",
+    "trecho": "A Trevvo Mobilidade iniciou um teste com 60 usuários em Santa Ilha para avaliar um novo sistema de monitoramento. O resultado deve sair em seis meses."
+  },
+  {
+    "id": "tre-003",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-04",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Usuários relatam falhas no aplicativo da Trevvo Mobilidade",
+    "trecho": "Usuários de Alto Cedral relataram falhas no aplicativo da Trevvo Mobilidade por 2 horas seguidas. A empresa diz que o problema já foi corrigido."
+  },
+  {
+    "id": "tre-004",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-05",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade estuda expansão para Alto Cedral",
+    "trecho": "A Trevvo Mobilidade avalia levar a operação para Alto Cedral no ano que vem. Um estudo de viabilidade com 200 entrevistas está em andamento."
+  },
+  {
+    "id": "tre-005",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-05",
+    "tema": "atendimento",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade reduz tempo de espera no atendimento",
+    "trecho": "A Trevvo Mobilidade cortou em 15% o tempo médio de espera no atendimento aos usuários. A central de Pedra Alva passou a funcionar também aos domingos."
+  },
+  {
+    "id": "tre-006",
+    "empresa": "trevvo",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-09-05",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Usuários relatam falhas no aplicativo da Trevvo Mobilidade",
+    "trecho": "Usuários de Campos de Lumi relataram falhas no aplicativo da Trevvo Mobilidade por 10 horas seguidas. A empresa diz que o problema já foi corrigido."
+  },
+  {
+    "id": "tre-007",
+    "empresa": "trevvo",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-06",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade recebe selo ambiental em Rio Sereno",
+    "trecho": "A estação de bicicletas da Trevvo Mobilidade em Rio Sereno recebeu um selo de gestão ambiental depois de 25 dias de auditoria. A empresa pretende levar o modelo às outras unidades."
+  },
+  {
+    "id": "tre-008",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-07",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade vence disputa com a secretaria de transportes",
+    "trecho": "A Justiça deu ganho de causa à Trevvo Mobilidade em disputa com a secretaria de transportes sobre tarifas em Rio Sereno. A decisão evita um custo de R$ 120 mil."
+  },
+  {
+    "id": "tre-009",
+    "empresa": "trevvo",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-07",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade estuda expansão para Vale do Junco",
+    "trecho": "A Trevvo Mobilidade avalia levar a operação para Vale do Junco no ano que vem. Um estudo de viabilidade com 410 entrevistas está em andamento."
+  },
+  {
+    "id": "tre-010",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-10",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Usuários relatam falhas no aplicativo da Trevvo Mobilidade",
+    "trecho": "Usuários de Campos de Lumi relataram falhas no aplicativo da Trevvo Mobilidade por 5 horas seguidas. A empresa diz que o problema já foi corrigido."
+  },
+  {
+    "id": "tre-011",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-14",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Projeto piloto da Trevvo Mobilidade é suspenso em Pedra Alva",
+    "trecho": "O projeto piloto da Trevvo Mobilidade em Pedra Alva foi suspenso depois de 27 dias. Participantes relataram problemas de funcionamento."
+  },
+  {
+    "id": "tre-012",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-15",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Obra da Trevvo Mobilidade em Alto Cedral atrasa 21 meses",
+    "trecho": "A obra da nova estação de bicicletas da Trevvo Mobilidade em Alto Cedral está 21 meses atrasada. A prefeitura cobra um novo cronograma."
+  },
+  {
+    "id": "tre-013",
+    "empresa": "trevvo",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-09-20",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade reorganiza equipes em Santa Ilha",
+    "trecho": "A Trevvo Mobilidade anunciou uma reorganização das equipes de Santa Ilha, sem cortes previstos. Cerca de 460 funcionários mudam de área."
+  },
+  {
+    "id": "tre-014",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-20",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Usuários relatam falhas no aplicativo da Trevvo Mobilidade",
+    "trecho": "Usuários de Santa Ilha relataram falhas no aplicativo da Trevvo Mobilidade por 13 horas seguidas. A empresa diz que o problema já foi corrigido."
+  },
+  {
+    "id": "tre-015",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-25",
+    "tema": "sustentabilidade",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade é multada por descarte irregular",
+    "trecho": "A Trevvo Mobilidade recebeu multa de R$ 400 mil por descarte irregular de resíduos em Pedra Alva. A empresa afirma que vai recorrer da decisão."
+  },
+  {
+    "id": "tre-016",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-25",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade divulga balanço sem surpresas",
+    "trecho": "O balanço da Trevvo Mobilidade mostrou 120 viagens por mês, número próximo ao do período anterior. Analistas ouvidos em Santa Ilha esperam um ano de ajustes."
+  },
+  {
+    "id": "tre-017",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-25",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade participa de fórum ambiental em Santa Ilha",
+    "trecho": "Representantes da Trevvo Mobilidade apresentaram em Santa Ilha o plano de redução de resíduos. A empresa não divulgou números novos durante o evento."
+  },
+  {
+    "id": "tre-018",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-27",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Secretaria de transportes abre consulta que afeta a Trevvo Mobilidade",
+    "trecho": "A secretaria de transportes abriu consulta pública sobre novas regras que podem afetar a Trevvo Mobilidade em Pedra Alva. O prazo para contribuições é de 30 dias."
+  },
+  {
+    "id": "tre-019",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-28",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade fecha estação de bicicletas em Nova Brisa",
+    "trecho": "A Trevvo Mobilidade fechou a estação de bicicletas de Nova Brisa por baixa demanda. Os 430 funcionários serão remanejados para outras unidades."
+  },
+  {
+    "id": "tre-020",
+    "empresa": "trevvo",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-09-28",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade acompanha mudança de regra em Porto Celeste",
+    "trecho": "A Trevvo Mobilidade diz acompanhar a proposta de mudança de regra em Porto Celeste e prevê impacto de 24% nos custos, sem detalhar valores."
+  },
+  {
+    "id": "tre-021",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-28",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade publica relatório de sustentabilidade",
+    "trecho": "O relatório anual da Trevvo Mobilidade detalha metas ambientais até 2030 e cita 260 ações em andamento. O documento destaca o programa de reciclagem de Alto Cedral."
+  },
+  {
+    "id": "tre-022",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-29",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Secretaria de transportes abre consulta que afeta a Trevvo Mobilidade",
+    "trecho": "A secretaria de transportes abriu consulta pública sobre novas regras que podem afetar a Trevvo Mobilidade em Vale do Junco. O prazo para contribuições é de 6 dias."
+  },
+  {
+    "id": "tre-023",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-02",
+    "tema": "regulacao",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade tem operação interditada em Alto Cedral",
+    "trecho": "A estação de bicicletas da Trevvo Mobilidade em Alto Cedral foi interditada por 7 dias pela secretaria de transportes. A empresa diz que cumpre as exigências."
+  },
+  {
+    "id": "tre-024",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-02",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade fecha estação de bicicletas em Nova Brisa",
+    "trecho": "A Trevvo Mobilidade fechou a estação de bicicletas de Nova Brisa por baixa demanda. Os 80 funcionários serão remanejados para outras unidades."
+  },
+  {
+    "id": "tre-025",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-10-03",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade cria programa de estágio com 270 vagas",
+    "trecho": "O programa de estágio da Trevvo Mobilidade terá 270 vagas, com prioridade para estudantes de Santa Ilha. A bolsa é 12% maior que a média da região."
+  },
+  {
+    "id": "tre-026",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-04",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade lança plano mensal de patinetes",
+    "trecho": "A Trevvo Mobilidade lançou em Vale do Junco a plano mensal de patinetes, com previsão de alcançar 440 usuários no primeiro ano. O projeto levou dois anos de desenvolvimento."
+  },
+  {
+    "id": "tre-027",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-10-04",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Projeto piloto da Trevvo Mobilidade é suspenso em Campos de Lumi",
+    "trecho": "O projeto piloto da Trevvo Mobilidade em Campos de Lumi foi suspenso depois de 4 dias. Participantes relataram problemas de funcionamento."
+  },
+  {
+    "id": "tre-028",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-08",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Lucro da Trevvo Mobilidade cai 29%",
+    "trecho": "O lucro da Trevvo Mobilidade recuou 29% no trimestre, pressionado pelo custo de baterias. A empresa diz que a operação de Pedra Alva foi a mais afetada."
+  },
+  {
+    "id": "tre-029",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-11",
+    "tema": "sustentabilidade",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade é multada por descarte irregular",
+    "trecho": "A Trevvo Mobilidade recebeu multa de R$ 100 mil por descarte irregular de resíduos em Alto Cedral. A empresa afirma que vai recorrer da decisão."
+  },
+  {
+    "id": "tre-030",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-11",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade chega a 16 estações de bicicletas",
+    "trecho": "Com a abertura em Vale do Junco, a Trevvo Mobilidade chegou a 16 estações de bicicletas. A meta é crescer 12% até o fim do ano que vem."
+  },
+  {
+    "id": "tre-031",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-12",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade reorganiza equipes em Campos de Lumi",
+    "trecho": "A Trevvo Mobilidade anunciou uma reorganização das equipes de Campos de Lumi, sem cortes previstos. Cerca de 420 funcionários mudam de área."
+  },
+  {
+    "id": "tre-032",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-12",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade chega a 18 estações de bicicletas",
+    "trecho": "Com a abertura em Vale do Junco, a Trevvo Mobilidade chegou a 18 estações de bicicletas. A meta é crescer 24% até o fim do ano que vem."
+  },
+  {
+    "id": "tre-033",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-12",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade reorganiza equipes em Porto Celeste",
+    "trecho": "A Trevvo Mobilidade anunciou uma reorganização das equipes de Porto Celeste, sem cortes previstos. Cerca de 290 funcionários mudam de área."
+  },
+  {
+    "id": "tre-034",
+    "empresa": "trevvo",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-10-13",
+    "tema": "regulacao",
+    "sentimento": "negativo",
+    "titulo": "Secretaria de transportes abre processo contra a Trevvo Mobilidade",
+    "trecho": "A secretaria de transportes abriu processo contra a Trevvo Mobilidade por irregularidades em Rio Sereno. A multa pode chegar a R$ 210 mil."
+  },
+  {
+    "id": "tre-035",
+    "empresa": "trevvo",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-10-14",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade obtém licença para operar em Vale do Junco",
+    "trecho": "A secretaria de transportes concedeu à Trevvo Mobilidade a licença para operar em Vale do Junco. A autorização vale por 3 meses e pode ser renovada."
+  },
+  {
+    "id": "tre-036",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-15",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade divulga balanço sem surpresas",
+    "trecho": "O balanço da Trevvo Mobilidade mostrou 440 viagens por mês, número próximo ao do período anterior. Analistas ouvidos em Campos de Lumi esperam um ano de ajustes."
+  },
+  {
+    "id": "tre-037",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-17",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade cresce 15% no trimestre",
+    "trecho": "A Trevvo Mobilidade registrou alta de 15% na receita do trimestre, puxada pela plano mensal de patinetes. A diretoria atribui o resultado à demanda em Rio Sereno."
+  },
+  {
+    "id": "tre-038",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-22",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade muda canais de atendimento",
+    "trecho": "A partir do mês que vem, a Trevvo Mobilidade concentra o atendimento em aplicativo e chat. O posto presencial de Vale do Junco continua aberto em horário reduzido."
+  },
+  {
+    "id": "tre-039",
+    "empresa": "trevvo",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-10-23",
+    "tema": "empregos",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade demite 150 funcionários",
+    "trecho": "A Trevvo Mobilidade demitiu 150 funcionários na unidade de Vale do Junco. O sindicato da categoria convocou assembleia para a próxima semana."
+  },
+  {
+    "id": "tre-040",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-25",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade bate recorde com 230 viagens por mês",
+    "trecho": "A Trevvo Mobilidade chegou a 230 viagens por mês, o maior número desde a fundação. O avanço veio principalmente das operações em Porto Celeste."
+  },
+  {
+    "id": "tre-041",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-27",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade revisa meta para baixo",
+    "trecho": "A Trevvo Mobilidade reduziu a meta anual para 150 viagens por mês depois de um trimestre fraco. Investidores em Nova Brisa cobraram explicações sobre o atraso."
+  },
+  {
+    "id": "tre-042",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-28",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade inaugura estação de bicicletas em Rio Sereno",
+    "trecho": "A Trevvo Mobilidade inaugurou uma estação de bicicletas em Rio Sereno, com investimento de R$ 390 milhões. A unidade deve atender toda a região."
+  },
+  {
+    "id": "tre-043",
+    "empresa": "trevvo",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-10-29",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade compra terreno em Porto Celeste",
+    "trecho": "A Trevvo Mobilidade comprou um terreno de 170 mil metros quadrados em Porto Celeste. A empresa ainda não definiu o uso da área."
+  },
+  {
+    "id": "tre-044",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-31",
+    "tema": "empregos",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade demite 350 funcionários",
+    "trecho": "A Trevvo Mobilidade demitiu 350 funcionários na unidade de Porto Celeste. O sindicato da categoria convocou assembleia para a próxima semana."
+  },
+  {
+    "id": "tre-045",
+    "empresa": "trevvo",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-10-31",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade inaugura estação de bicicletas em Porto Celeste",
+    "trecho": "A Trevvo Mobilidade inaugurou uma estação de bicicletas em Porto Celeste, com investimento de R$ 90 milhões. A unidade deve atender toda a região."
+  },
+  {
+    "id": "tre-046",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-01",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade lança plano mensal de patinetes",
+    "trecho": "A Trevvo Mobilidade lançou em Alto Cedral a plano mensal de patinetes, com previsão de alcançar 120 usuários no primeiro ano. O projeto levou dois anos de desenvolvimento."
+  },
+  {
+    "id": "tre-047",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-01",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade recebe selo ambiental em Porto Celeste",
+    "trecho": "A estação de bicicletas da Trevvo Mobilidade em Porto Celeste recebeu um selo de gestão ambiental depois de 11 dias de auditoria. A empresa pretende levar o modelo às outras unidades."
+  },
+  {
+    "id": "tre-048",
+    "empresa": "trevvo",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-05",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Reclamações contra a Trevvo Mobilidade sobem 30%",
+    "trecho": "As reclamações de usuários contra a Trevvo Mobilidade subiram 30% no Procon de Alto Cedral. A maior parte trata de cobranças em duplicidade."
+  },
+  {
+    "id": "tre-049",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-06",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Trevvo Mobilidade fecha estação de bicicletas em Alto Cedral",
+    "trecho": "A Trevvo Mobilidade fechou a estação de bicicletas de Alto Cedral por baixa demanda. Os 350 funcionários serão remanejados para outras unidades."
+  },
+  {
+    "id": "tre-050",
+    "empresa": "trevvo",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-06",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Secretaria de transportes abre consulta que afeta a Trevvo Mobilidade",
+    "trecho": "A secretaria de transportes abriu consulta pública sobre novas regras que podem afetar a Trevvo Mobilidade em Porto Celeste. O prazo para contribuições é de 16 dias."
+  },
+  {
+    "id": "tre-051",
+    "empresa": "trevvo",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-11-07",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade obtém licença para operar em Nova Brisa",
+    "trecho": "A secretaria de transportes concedeu à Trevvo Mobilidade a licença para operar em Nova Brisa. A autorização vale por 12 meses e pode ser renovada."
+  },
+  {
+    "id": "tre-052",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-11-08",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade vence disputa com a secretaria de transportes",
+    "trecho": "A Justiça deu ganho de causa à Trevvo Mobilidade em disputa com a secretaria de transportes sobre tarifas em Rio Sereno. A decisão evita um custo de R$ 420 mil."
+  },
+  {
+    "id": "tre-053",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-10",
+    "tema": "regulacao",
+    "sentimento": "negativo",
+    "titulo": "Secretaria de transportes abre processo contra a Trevvo Mobilidade",
+    "trecho": "A secretaria de transportes abriu processo contra a Trevvo Mobilidade por irregularidades em Pedra Alva. A multa pode chegar a R$ 300 mil."
+  },
+  {
+    "id": "tre-054",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-11-11",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade muda canais de atendimento",
+    "trecho": "A partir do mês que vem, a Trevvo Mobilidade concentra o atendimento em aplicativo e chat. O posto presencial de Campos de Lumi continua aberto em horário reduzido."
+  },
+  {
+    "id": "tre-055",
+    "empresa": "trevvo",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-11-11",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Projeto piloto da Trevvo Mobilidade é suspenso em Campos de Lumi",
+    "trecho": "O projeto piloto da Trevvo Mobilidade em Campos de Lumi foi suspenso depois de 17 dias. Participantes relataram problemas de funcionamento."
+  },
+  {
+    "id": "tre-056",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-12",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade obtém licença para operar em Pedra Alva",
+    "trecho": "A secretaria de transportes concedeu à Trevvo Mobilidade a licença para operar em Pedra Alva. A autorização vale por 29 meses e pode ser renovada."
+  },
+  {
+    "id": "tre-057",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-12",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade acompanha mudança de regra em Porto Celeste",
+    "trecho": "A Trevvo Mobilidade diz acompanhar a proposta de mudança de regra em Porto Celeste e prevê impacto de 9% nos custos, sem detalhar valores."
+  },
+  {
+    "id": "tre-058",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-14",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Reclamações contra a Trevvo Mobilidade sobem 26%",
+    "trecho": "As reclamações de usuários contra a Trevvo Mobilidade subiram 26% no Procon de Porto Celeste. A maior parte trata de cobranças em duplicidade."
+  },
+  {
+    "id": "tre-059",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-11-15",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade abre laboratório de inovação em Vale do Junco",
+    "trecho": "O novo laboratório da Trevvo Mobilidade em Vale do Junco terá 20 pesquisadores dedicados a novos produtos. A empresa investiu R$ 13 milhões na estrutura."
+  },
+  {
+    "id": "tre-060",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-15",
+    "tema": "atendimento",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade lidera ranking de satisfação em Porto Celeste",
+    "trecho": "Uma pesquisa com 260 usuários de Porto Celeste colocou a Trevvo Mobilidade no topo do ranking de satisfação do setor. O atendimento digital foi o item mais bem avaliado."
+  },
+  {
+    "id": "tre-061",
+    "empresa": "trevvo",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-16",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade bate recorde com 250 viagens por mês",
+    "trecho": "A Trevvo Mobilidade chegou a 250 viagens por mês, o maior número desde a fundação. O avanço veio principalmente das operações em Rio Sereno."
+  },
+  {
+    "id": "tre-062",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-11-16",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade obtém licença para operar em Campos de Lumi",
+    "trecho": "A secretaria de transportes concedeu à Trevvo Mobilidade a licença para operar em Campos de Lumi. A autorização vale por 21 meses e pode ser renovada."
+  },
+  {
+    "id": "tre-063",
+    "empresa": "trevvo",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-18",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade inaugura estação de bicicletas em Santa Ilha",
+    "trecho": "A Trevvo Mobilidade inaugurou uma estação de bicicletas em Santa Ilha, com investimento de R$ 320 milhões. A unidade deve atender toda a região."
+  },
+  {
+    "id": "tre-064",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-11-18",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade amplia horário da central em Nova Brisa",
+    "trecho": "A central de atendimento da Trevvo Mobilidade em Nova Brisa passa a atender até as 22h. A mudança atende cerca de 290 usuários da região."
+  },
+  {
+    "id": "tre-065",
+    "empresa": "trevvo",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-11-18",
+    "tema": "regulacao",
+    "sentimento": "negativo",
+    "titulo": "Secretaria de transportes abre processo contra a Trevvo Mobilidade",
+    "trecho": "A secretaria de transportes abriu processo contra a Trevvo Mobilidade por irregularidades em Porto Celeste. A multa pode chegar a R$ 190 mil."
+  },
+  {
+    "id": "tre-066",
+    "empresa": "trevvo",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-11-19",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Trevvo Mobilidade abre laboratório de inovação em Campos de Lumi",
+    "trecho": "O novo laboratório da Trevvo Mobilidade em Campos de Lumi terá 11 pesquisadores dedicados a novos produtos. A empresa investiu R$ 31 milhões na estrutura."
+  },
+  {
+    "id": "tre-067",
+    "empresa": "trevvo",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-21",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Obra da Trevvo Mobilidade em Pedra Alva atrasa 25 meses",
+    "trecho": "A obra da nova estação de bicicletas da Trevvo Mobilidade em Pedra Alva está 25 meses atrasada. A prefeitura cobra um novo cronograma."
+  },
+  {
+    "id": "tre-068",
+    "empresa": "trevvo",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-11-24",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade adota modelo híbrido de trabalho",
+    "trecho": "A Trevvo Mobilidade passa a adotar o trabalho híbrido para 450 funcionários administrativos. A sede de Vale do Junco terá ocupação reduzida."
+  },
+  {
+    "id": "tre-069",
+    "empresa": "trevvo",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-28",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Obra da Trevvo Mobilidade em Santa Ilha atrasa 15 meses",
+    "trecho": "A obra da nova estação de bicicletas da Trevvo Mobilidade em Santa Ilha está 15 meses atrasada. A prefeitura cobra um novo cronograma."
+  },
+  {
+    "id": "tre-070",
+    "empresa": "trevvo",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-30",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Trevvo Mobilidade adota modelo híbrido de trabalho",
+    "trecho": "A Trevvo Mobilidade passa a adotar o trabalho híbrido para 40 funcionários administrativos. A sede de Pedra Alva terá ocupação reduzida."
+  },
+  {
+    "id": "cir-001",
+    "empresa": "cirandi",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-01",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Reclamações contra a Cirandi Alimentos sobem 20%",
+    "trecho": "As reclamações de consumidores contra a Cirandi Alimentos subiram 20% no Procon de Vale do Junco. A maior parte trata de cobranças em duplicidade."
+  },
+  {
+    "id": "cir-002",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-03",
+    "tema": "regulacao",
+    "sentimento": "negativo",
+    "titulo": "Vigilância sanitária abre processo contra a Cirandi Alimentos",
+    "trecho": "A vigilância sanitária abriu processo contra a Cirandi Alimentos por irregularidades em Vale do Junco. A multa pode chegar a R$ 250 mil."
+  },
+  {
+    "id": "cir-003",
+    "empresa": "cirandi",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-09-03",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Receita da Cirandi Alimentos fica estável no trimestre",
+    "trecho": "A receita da Cirandi Alimentos variou 3% no trimestre, dentro do previsto pela empresa. A companhia manteve as projeções para o ano e citou Campos de Lumi como mercado prioritário."
+  },
+  {
+    "id": "cir-004",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-04",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos recebe selo ambiental em Vale do Junco",
+    "trecho": "A fábrica da Cirandi Alimentos em Vale do Junco recebeu um selo de gestão ambiental depois de 25 dias de auditoria. A empresa pretende levar o modelo às outras unidades."
+  },
+  {
+    "id": "cir-005",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-09",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Vigilância sanitária abre consulta que afeta a Cirandi Alimentos",
+    "trecho": "A vigilância sanitária abriu consulta pública sobre novas regras que podem afetar a Cirandi Alimentos em Vale do Junco. O prazo para contribuições é de 14 dias."
+  },
+  {
+    "id": "cir-006",
+    "empresa": "cirandi",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-09-10",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos publica relatório de sustentabilidade",
+    "trecho": "O relatório anual da Cirandi Alimentos detalha metas ambientais até 2030 e cita 390 ações em andamento. O documento destaca o programa de reciclagem de Nova Brisa."
+  },
+  {
+    "id": "cir-007",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-09-11",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos bate recorde com 290 toneladas por mês",
+    "trecho": "A Cirandi Alimentos chegou a 290 toneladas por mês, o maior número desde a fundação. O avanço veio principalmente das operações em Nova Brisa."
+  },
+  {
+    "id": "cir-008",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-12",
+    "tema": "sustentabilidade",
+    "sentimento": "negativo",
+    "titulo": "Cirandi Alimentos é multada por descarte irregular",
+    "trecho": "A Cirandi Alimentos recebeu multa de R$ 260 mil por descarte irregular de resíduos em Rio Sereno. A empresa afirma que vai recorrer da decisão."
+  },
+  {
+    "id": "cir-009",
+    "empresa": "cirandi",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-09-13",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos participa de fórum ambiental em Rio Sereno",
+    "trecho": "Representantes da Cirandi Alimentos apresentaram em Rio Sereno o plano de redução de resíduos. A empresa não divulgou números novos durante o evento."
+  },
+  {
+    "id": "cir-010",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-09-13",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Projeto piloto da Cirandi Alimentos é suspenso em Nova Brisa",
+    "trecho": "O projeto piloto da Cirandi Alimentos em Nova Brisa foi suspenso depois de 18 dias. Participantes relataram problemas de funcionamento."
+  },
+  {
+    "id": "cir-011",
+    "empresa": "cirandi",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-15",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Cirandi Alimentos fecha fábrica em Vale do Junco",
+    "trecho": "A Cirandi Alimentos fechou a fábrica de Vale do Junco por baixa demanda. Os 420 funcionários serão remanejados para outras unidades."
+  },
+  {
+    "id": "cir-012",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-09-17",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos estuda expansão para Porto Celeste",
+    "trecho": "A Cirandi Alimentos avalia levar a operação para Porto Celeste no ano que vem. Um estudo de viabilidade com 390 entrevistas está em andamento."
+  },
+  {
+    "id": "cir-013",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-18",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos reduz emissões em 16%",
+    "trecho": "A Cirandi Alimentos informou queda de 16% nas emissões de carbono em um ano. A fábrica de Alto Cedral passou a operar com reaproveitamento de água."
+  },
+  {
+    "id": "cir-014",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-19",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos cria programa de estágio com 130 vagas",
+    "trecho": "O programa de estágio da Cirandi Alimentos terá 130 vagas, com prioridade para estudantes de Nova Brisa. A bolsa é 10% maior que a média da região."
+  },
+  {
+    "id": "cir-015",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-09-19",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos bate recorde com 450 toneladas por mês",
+    "trecho": "A Cirandi Alimentos chegou a 450 toneladas por mês, o maior número desde a fundação. O avanço veio principalmente das operações em Rio Sereno."
+  },
+  {
+    "id": "cir-016",
+    "empresa": "cirandi",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-09-22",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos participa de fórum ambiental em Rio Sereno",
+    "trecho": "Representantes da Cirandi Alimentos apresentaram em Rio Sereno o plano de redução de resíduos. A empresa não divulgou números novos durante o evento."
+  },
+  {
+    "id": "cir-017",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-26",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos recebe selo ambiental em Santa Ilha",
+    "trecho": "A fábrica da Cirandi Alimentos em Santa Ilha recebeu um selo de gestão ambiental depois de 21 dias de auditoria. A empresa pretende levar o modelo às outras unidades."
+  },
+  {
+    "id": "cir-018",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-26",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos obtém licença para operar em Campos de Lumi",
+    "trecho": "A vigilância sanitária concedeu à Cirandi Alimentos a licença para operar em Campos de Lumi. A autorização vale por 11 meses e pode ser renovada."
+  },
+  {
+    "id": "cir-019",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-28",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Projeto piloto da Cirandi Alimentos é suspenso em Porto Celeste",
+    "trecho": "O projeto piloto da Cirandi Alimentos em Porto Celeste foi suspenso depois de 15 dias. Participantes relataram problemas de funcionamento."
+  },
+  {
+    "id": "cir-020",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-09-29",
+    "tema": "expansao",
+    "sentimento": "negativo",
+    "titulo": "Cirandi Alimentos fecha fábrica em Vale do Junco",
+    "trecho": "A Cirandi Alimentos fechou a fábrica de Vale do Junco por baixa demanda. Os 230 funcionários serão remanejados para outras unidades."
+  },
+  {
+    "id": "cir-021",
+    "empresa": "cirandi",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-09-29",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos muda canais de atendimento",
+    "trecho": "A partir do mês que vem, a Cirandi Alimentos concentra o atendimento em aplicativo e chat. O posto presencial de Porto Celeste continua aberto em horário reduzido."
+  },
+  {
+    "id": "cir-022",
+    "empresa": "cirandi",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-09-29",
+    "tema": "sustentabilidade",
+    "sentimento": "negativo",
+    "titulo": "Moradores de Pedra Alva reclamam de ruído da Cirandi Alimentos",
+    "trecho": "Moradores de Pedra Alva relatam ruído constante na fábrica da Cirandi Alimentos. Um abaixo-assinado com 100 assinaturas foi entregue à prefeitura."
+  },
+  {
+    "id": "cir-023",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-09-30",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos chega a 4 fábricas",
+    "trecho": "Com a abertura em Santa Ilha, a Cirandi Alimentos chegou a 4 fábricas. A meta é crescer 29% até o fim do ano que vem."
+  },
+  {
+    "id": "cir-024",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-09-30",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos adota modelo híbrido de trabalho",
+    "trecho": "A Cirandi Alimentos passa a adotar o trabalho híbrido para 230 funcionários administrativos. A sede de Pedra Alva terá ocupação reduzida."
+  },
+  {
+    "id": "cir-025",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-02",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos amplia horário da central em Campos de Lumi",
+    "trecho": "A central de atendimento da Cirandi Alimentos em Campos de Lumi passa a atender até as 22h. A mudança atende cerca de 420 consumidores da região."
+  },
+  {
+    "id": "cir-026",
+    "empresa": "cirandi",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-10-02",
+    "tema": "empregos",
+    "sentimento": "negativo",
+    "titulo": "Funcionários da Cirandi Alimentos entram em greve em Porto Celeste",
+    "trecho": "Funcionários da Cirandi Alimentos em Porto Celeste cruzaram os braços por reajuste de 24%. A empresa diz que a proposta atual é a possível."
+  },
+  {
+    "id": "cir-027",
+    "empresa": "cirandi",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-03",
+    "tema": "regulacao",
+    "sentimento": "negativo",
+    "titulo": "Vigilância sanitária abre processo contra a Cirandi Alimentos",
+    "trecho": "A vigilância sanitária abriu processo contra a Cirandi Alimentos por irregularidades em Rio Sereno. A multa pode chegar a R$ 390 mil."
+  },
+  {
+    "id": "cir-028",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-07",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Reclamações contra a Cirandi Alimentos sobem 25%",
+    "trecho": "As reclamações de consumidores contra a Cirandi Alimentos subiram 25% no Procon de Campos de Lumi. A maior parte trata de cobranças em duplicidade."
+  },
+  {
+    "id": "cir-029",
+    "empresa": "cirandi",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-08",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos recebe selo ambiental em Campos de Lumi",
+    "trecho": "A fábrica da Cirandi Alimentos em Campos de Lumi recebeu um selo de gestão ambiental depois de 5 dias de auditoria. A empresa pretende levar o modelo às outras unidades."
+  },
+  {
+    "id": "cir-030",
+    "empresa": "cirandi",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-10-08",
+    "tema": "empregos",
+    "sentimento": "negativo",
+    "titulo": "Funcionários da Cirandi Alimentos entram em greve em Rio Sereno",
+    "trecho": "Funcionários da Cirandi Alimentos em Rio Sereno cruzaram os braços por reajuste de 8%. A empresa diz que a proposta atual é a possível."
+  },
+  {
+    "id": "cir-031",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-08",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos divulga balanço sem surpresas",
+    "trecho": "O balanço da Cirandi Alimentos mostrou 70 toneladas por mês, número próximo ao do período anterior. Analistas ouvidos em Nova Brisa esperam um ano de ajustes."
+  },
+  {
+    "id": "cir-032",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-09",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos cresce 21% no trimestre",
+    "trecho": "A Cirandi Alimentos registrou alta de 21% na receita do trimestre, puxada pela linha de granolas sem açúcar. A diretoria atribui o resultado à demanda em Alto Cedral."
+  },
+  {
+    "id": "cir-033",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-10-11",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Reclamações contra a Cirandi Alimentos sobem 31%",
+    "trecho": "As reclamações de consumidores contra a Cirandi Alimentos subiram 31% no Procon de Santa Ilha. A maior parte trata de cobranças em duplicidade."
+  },
+  {
+    "id": "cir-034",
+    "empresa": "cirandi",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-10-12",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Reclamações contra a Cirandi Alimentos sobem 25%",
+    "trecho": "As reclamações de consumidores contra a Cirandi Alimentos subiram 25% no Procon de Campos de Lumi. A maior parte trata de cobranças em duplicidade."
+  },
+  {
+    "id": "cir-035",
+    "empresa": "cirandi",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-10-13",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos obtém licença para operar em Campos de Lumi",
+    "trecho": "A vigilância sanitária concedeu à Cirandi Alimentos a licença para operar em Campos de Lumi. A autorização vale por 12 meses e pode ser renovada."
+  },
+  {
+    "id": "cir-036",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-10-16",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos lança linha de granolas sem açúcar",
+    "trecho": "A Cirandi Alimentos lançou em Pedra Alva a linha de granolas sem açúcar, com previsão de alcançar 400 consumidores no primeiro ano. O projeto levou dois anos de desenvolvimento."
+  },
+  {
+    "id": "cir-037",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-22",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos adota modelo híbrido de trabalho",
+    "trecho": "A Cirandi Alimentos passa a adotar o trabalho híbrido para 270 funcionários administrativos. A sede de Vale do Junco terá ocupação reduzida."
+  },
+  {
+    "id": "cir-038",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-23",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos bate recorde com 190 toneladas por mês",
+    "trecho": "A Cirandi Alimentos chegou a 190 toneladas por mês, o maior número desde a fundação. O avanço veio principalmente das operações em Porto Celeste."
+  },
+  {
+    "id": "cir-039",
+    "empresa": "cirandi",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-10-24",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos estuda expansão para Campos de Lumi",
+    "trecho": "A Cirandi Alimentos avalia levar a operação para Campos de Lumi no ano que vem. Um estudo de viabilidade com 410 entrevistas está em andamento."
+  },
+  {
+    "id": "cir-040",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-25",
+    "tema": "sustentabilidade",
+    "sentimento": "negativo",
+    "titulo": "Moradores de Vale do Junco reclamam de ruído da Cirandi Alimentos",
+    "trecho": "Moradores de Vale do Junco relatam ruído constante na fábrica da Cirandi Alimentos. Um abaixo-assinado com 440 assinaturas foi entregue à prefeitura."
+  },
+  {
+    "id": "cir-041",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-25",
+    "tema": "atendimento",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos lidera ranking de satisfação em Alto Cedral",
+    "trecho": "Uma pesquisa com 480 consumidores de Alto Cedral colocou a Cirandi Alimentos no topo do ranking de satisfação do setor. O atendimento digital foi o item mais bem avaliado."
+  },
+  {
+    "id": "cir-042",
+    "empresa": "cirandi",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-10-27",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos reduz emissões em 7%",
+    "trecho": "A Cirandi Alimentos informou queda de 7% nas emissões de carbono em um ano. A fábrica de Rio Sereno passou a operar com reaproveitamento de água."
+  },
+  {
+    "id": "cir-043",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-10-28",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos abre laboratório de inovação em Santa Ilha",
+    "trecho": "O novo laboratório da Cirandi Alimentos em Santa Ilha terá 22 pesquisadores dedicados a novos produtos. A empresa investiu R$ 34 milhões na estrutura."
+  },
+  {
+    "id": "cir-044",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-10-28",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos cria programa de estágio com 70 vagas",
+    "trecho": "O programa de estágio da Cirandi Alimentos terá 70 vagas, com prioridade para estudantes de Campos de Lumi. A bolsa é 17% maior que a média da região."
+  },
+  {
+    "id": "cir-045",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-10-28",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos participa de fórum ambiental em Campos de Lumi",
+    "trecho": "Representantes da Cirandi Alimentos apresentaram em Campos de Lumi o plano de redução de resíduos. A empresa não divulgou números novos durante o evento."
+  },
+  {
+    "id": "cir-046",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-10-31",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos abre laboratório de inovação em Campos de Lumi",
+    "trecho": "O novo laboratório da Cirandi Alimentos em Campos de Lumi terá 8 pesquisadores dedicados a novos produtos. A empresa investiu R$ 23 milhões na estrutura."
+  },
+  {
+    "id": "cir-047",
+    "empresa": "cirandi",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-11-01",
+    "tema": "atendimento",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos muda canais de atendimento",
+    "trecho": "A partir do mês que vem, a Cirandi Alimentos concentra o atendimento em aplicativo e chat. O posto presencial de Santa Ilha continua aberto em horário reduzido."
+  },
+  {
+    "id": "cir-048",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-02",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos abre 300 vagas em Campos de Lumi",
+    "trecho": "A Cirandi Alimentos abriu 300 vagas de emprego em Campos de Lumi, a maior parte para a nova fábrica. As inscrições vão até o fim do mês."
+  },
+  {
+    "id": "cir-049",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-02",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Receita da Cirandi Alimentos fica estável no trimestre",
+    "trecho": "A receita da Cirandi Alimentos variou 9% no trimestre, dentro do previsto pela empresa. A companhia manteve as projeções para o ano e citou Porto Celeste como mercado prioritário."
+  },
+  {
+    "id": "cir-050",
+    "empresa": "cirandi",
+    "veiculo": "Revista Mercado Claro",
+    "data": "2026-11-04",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos participa de fórum ambiental em Santa Ilha",
+    "trecho": "Representantes da Cirandi Alimentos apresentaram em Santa Ilha o plano de redução de resíduos. A empresa não divulgou números novos durante o evento."
+  },
+  {
+    "id": "cir-051",
+    "empresa": "cirandi",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-05",
+    "tema": "regulacao",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos acompanha mudança de regra em Santa Ilha",
+    "trecho": "A Cirandi Alimentos diz acompanhar a proposta de mudança de regra em Santa Ilha e prevê impacto de 7% nos custos, sem detalhar valores."
+  },
+  {
+    "id": "cir-052",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-06",
+    "tema": "atendimento",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos reduz tempo de espera no atendimento",
+    "trecho": "A Cirandi Alimentos cortou em 28% o tempo médio de espera no atendimento aos consumidores. A central de Vale do Junco passou a funcionar também aos domingos."
+  },
+  {
+    "id": "cir-053",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-11-06",
+    "tema": "expansao",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos compra terreno em Nova Brisa",
+    "trecho": "A Cirandi Alimentos comprou um terreno de 150 mil metros quadrados em Nova Brisa. A empresa ainda não definiu o uso da área."
+  },
+  {
+    "id": "cir-054",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-08",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Lucro da Cirandi Alimentos cai 7%",
+    "trecho": "O lucro da Cirandi Alimentos recuou 7% no trimestre, pressionado pelo custo de aveia. A empresa diz que a operação de Porto Celeste foi a mais afetada."
+  },
+  {
+    "id": "cir-055",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-10",
+    "tema": "empregos",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos adota modelo híbrido de trabalho",
+    "trecho": "A Cirandi Alimentos passa a adotar o trabalho híbrido para 130 funcionários administrativos. A sede de Alto Cedral terá ocupação reduzida."
+  },
+  {
+    "id": "cir-056",
+    "empresa": "cirandi",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-11-10",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos abre laboratório de inovação em Santa Ilha",
+    "trecho": "O novo laboratório da Cirandi Alimentos em Santa Ilha terá 7 pesquisadores dedicados a novos produtos. A empresa investiu R$ 34 milhões na estrutura."
+  },
+  {
+    "id": "cir-057",
+    "empresa": "cirandi",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-11",
+    "tema": "regulacao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos vence disputa com a vigilância sanitária",
+    "trecho": "A Justiça deu ganho de causa à Cirandi Alimentos em disputa com a vigilância sanitária sobre tarifas em Nova Brisa. A decisão evita um custo de R$ 250 mil."
+  },
+  {
+    "id": "cir-058",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-12",
+    "tema": "expansao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos chega a 29 fábricas",
+    "trecho": "Com a abertura em Porto Celeste, a Cirandi Alimentos chegou a 29 fábricas. A meta é crescer 14% até o fim do ano que vem."
+  },
+  {
+    "id": "cir-059",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-11-12",
+    "tema": "inovacao",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos abre laboratório de inovação em Campos de Lumi",
+    "trecho": "O novo laboratório da Cirandi Alimentos em Campos de Lumi terá 24 pesquisadores dedicados a novos produtos. A empresa investiu R$ 6 milhões na estrutura."
+  },
+  {
+    "id": "cir-060",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-14",
+    "tema": "inovacao",
+    "sentimento": "negativo",
+    "titulo": "Cirandi Alimentos adia lançamento da linha de granolas sem açúcar",
+    "trecho": "A Cirandi Alimentos adiou para o próximo ano o lançamento da linha de granolas sem açúcar em Nova Brisa. A empresa cita falhas encontradas em 26 testes de campo."
+  },
+  {
+    "id": "cir-061",
+    "empresa": "cirandi",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-14",
+    "tema": "sustentabilidade",
+    "sentimento": "negativo",
+    "titulo": "Cirandi Alimentos é multada por descarte irregular",
+    "trecho": "A Cirandi Alimentos recebeu multa de R$ 330 mil por descarte irregular de resíduos em Alto Cedral. A empresa afirma que vai recorrer da decisão."
+  },
+  {
+    "id": "cir-062",
+    "empresa": "cirandi",
+    "veiculo": "Blog Tecla Verde",
+    "data": "2026-11-16",
+    "tema": "resultados",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos divulga balanço sem surpresas",
+    "trecho": "O balanço da Cirandi Alimentos mostrou 370 toneladas por mês, número próximo ao do período anterior. Analistas ouvidos em Santa Ilha esperam um ano de ajustes."
+  },
+  {
+    "id": "cir-063",
+    "empresa": "cirandi",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-18",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Lucro da Cirandi Alimentos cai 10%",
+    "trecho": "O lucro da Cirandi Alimentos recuou 10% no trimestre, pressionado pelo custo de aveia. A empresa diz que a operação de Pedra Alva foi a mais afetada."
+  },
+  {
+    "id": "cir-064",
+    "empresa": "cirandi",
+    "veiculo": "Jornal Vale Aberto",
+    "data": "2026-11-20",
+    "tema": "sustentabilidade",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos reduz emissões em 20%",
+    "trecho": "A Cirandi Alimentos informou queda de 20% nas emissões de carbono em um ano. A fábrica de Rio Sereno passou a operar com reaproveitamento de água."
+  },
+  {
+    "id": "cir-065",
+    "empresa": "cirandi",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-11-21",
+    "tema": "empregos",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos abre 140 vagas em Campos de Lumi",
+    "trecho": "A Cirandi Alimentos abriu 140 vagas de emprego em Campos de Lumi, a maior parte para a nova fábrica. As inscrições vão até o fim do mês."
+  },
+  {
+    "id": "cir-066",
+    "empresa": "cirandi",
+    "veiculo": "Diário Serra Azul",
+    "data": "2026-11-21",
+    "tema": "sustentabilidade",
+    "sentimento": "neutro",
+    "titulo": "Cirandi Alimentos publica relatório de sustentabilidade",
+    "trecho": "O relatório anual da Cirandi Alimentos detalha metas ambientais até 2030 e cita 200 ações em andamento. O documento destaca o programa de reciclagem de Santa Ilha."
+  },
+  {
+    "id": "cir-067",
+    "empresa": "cirandi",
+    "veiculo": "Canal Horizonte 7",
+    "data": "2026-11-22",
+    "tema": "resultados",
+    "sentimento": "negativo",
+    "titulo": "Cirandi Alimentos revisa meta para baixo",
+    "trecho": "A Cirandi Alimentos reduziu a meta anual para 450 toneladas por mês depois de um trimestre fraco. Investidores em Pedra Alva cobraram explicações sobre o atraso."
+  },
+  {
+    "id": "cir-068",
+    "empresa": "cirandi",
+    "veiculo": "Portal Ponto Norte",
+    "data": "2026-11-23",
+    "tema": "resultados",
+    "sentimento": "positivo",
+    "titulo": "Cirandi Alimentos bate recorde com 350 toneladas por mês",
+    "trecho": "A Cirandi Alimentos chegou a 350 toneladas por mês, o maior número desde a fundação. O avanço veio principalmente das operações em Vale do Junco."
+  },
+  {
+    "id": "cir-069",
+    "empresa": "cirandi",
+    "veiculo": "Boletim Cidade Viva",
+    "data": "2026-11-23",
+    "tema": "regulacao",
+    "sentimento": "negativo",
+    "titulo": "Vigilância sanitária abre processo contra a Cirandi Alimentos",
+    "trecho": "A vigilância sanitária abriu processo contra a Cirandi Alimentos por irregularidades em Rio Sereno. A multa pode chegar a R$ 230 mil."
+  },
+  {
+    "id": "cir-070",
+    "empresa": "cirandi",
+    "veiculo": "Rádio Maré Alta",
+    "data": "2026-11-23",
+    "tema": "atendimento",
+    "sentimento": "negativo",
+    "titulo": "Consumidores relatam falhas no aplicativo da Cirandi Alimentos",
+    "trecho": "Usuários de Campos de Lumi relataram falhas no aplicativo da Cirandi Alimentos por 27 horas seguidas. A empresa diz que o problema já foi corrigido."
+  }
+]
